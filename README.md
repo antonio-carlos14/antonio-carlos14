@@ -23,7 +23,7 @@
       <br>
       <img width="200" height="200" alt="Avatar" src="https://github.com/user-attachments/assets/6c5807f9-53a3-4c02-8e1d-6864cc6bfaa9" />
     </td>
-    <td width="70%" valign="top">
+    <td width="70%" align="center" valign="top">
       <h2>Sobre Mim ☕ <img width="30" height="42" align="absmiddle" alt="Sticker Café" src="https://github.com/user-attachments/assets/07688263-d942-47a7-ac50-71550708238f" /></h2>
       <p>
         Bem-vindo ao meu GitHub! 👋 <br>
@@ -76,29 +76,24 @@
 
 <br>
 
-<!-- Estatísticas Dinâmicas, Linguagens e Sequências -->
+<!-- Estatísticas Dinâmicas, Sequências e Gráfico de Linguagens Centralizado -->
 <div align="center">
   <a href="https://github.com/antonio-carlos14">
     <img src="https://github-readme-stats.vercel.app/api?username=antonio-carlos14&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=pt-BR" alt="Estatísticas do Antônio" />
   </a>
+  <img src="https://streak-stats.demolab.com/?user=antonio-carlos14&theme=tokyonight&hide_border=true&locale=pt" alt="Sequência de Contribuições" />
+  <br>
   <a href="https://github.com/antonio-carlos14">
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=antonio-carlos14&layout=compact&theme=tokyonight&hide_border=true&locale=pt-BR" alt="Linguagens mais usadas" />
   </a>
-  <br>
-  <img src="https://streak-stats.demolab.com/?user=antonio-carlos14&theme=tokyonight&hide_border=true&locale=pt" alt="Sequência de Contribuições" />
 </div>
 
 <br>
 
-<!-- Gráficos de Commits e Atividade (Acima da Cobrinha) -->
+<!-- Gráfico de Commits Acima da Cobrinha -->
 <div align="center">
-  <h3>📊 Raio-X de Commits e Atividade</h3>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=antonio-carlos14&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de Commits e Atividade" />
-  <br>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=antonio-carlos14&theme=tokyonight&utcOffset=-3" alt="Horário Mais Produtivo de Commits" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=antonio-carlos14&theme=tokyonight" alt="Repositórios por Linguagem" />
-  <br>
-  <img src="https://github-profile-trophy.vercel.app/?username=antonio-carlos14&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="Conquistas no GitHub" />
+  <h3>📊 Gráfico de Commits</h3>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=antonio-carlos14&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de Commits" />
 </div>
 
 <br>
