@@ -69,7 +69,8 @@
 
 <!-- Citação Dev com Fundo Escuro -->
 <div align="center">
-  <h3>✍️ Frase Aleatória de Dev 🎮🕹️👾</h3>
+  <h3>✍️ Frase Aleatória de Dev 🎮🕹️👾 <img width="32" height="32" alt="b65f91b58edd46faabdc685aeefcf37d~tplv-dhq7zx4c1p-video2sticker-mid" src="https://github.com/user-attachments/assets/cd140e07-caf8-4462-ba79-3f4bd8a3656b" />
+</h3>
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="Random Dev Quote" />
 </div>
 
