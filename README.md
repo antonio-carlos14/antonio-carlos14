@@ -79,7 +79,6 @@
 <!-- Estatísticas Dinâmicas, Sequências e Gráfico de Linguagens Centralizado -->
 <div align="center">
   <a href="https://github.com/antonio-carlos14">
-    <img src="https://github-readme-stats.vercel.app/api?username=antonio-carlos14&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=pt-BR" alt="Estatísticas do Antônio" />
   </a>
   <img src="https://streak-stats.demolab.com/?user=antonio-carlos14&theme=tokyonight&hide_border=true&locale=pt" alt="Sequência de Contribuições" />
   <br>
@@ -89,13 +88,6 @@
 </div>
 
 <br>
-
-<!-- Gráfico de Commits Acima da Cobrinha -->
-<div align="center">
-  <h3>📊 Gráfico de Commits</h3>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=antonio-carlos14&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de Commits" />
-</div>
-
 <br>
 
 <!-- Animação da Cobrinha (Contribuições) -->
