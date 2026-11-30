@@ -3,6 +3,19 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:2ea043&height=200&section=header&text=Falaee,%20bem-vindo%20ao%20meu%20portf%C3%B3lio!&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ant%C3%B4nio%20Carlos%20%7C%20Estudante%20de%20Inform%C3%A1tica&descAlignY=58&descSize=18" />
 </div>
 
+<!-- Badges e Configurações Legais -->
+<div align="center">
+  <img src="https://img.shields.io/badge/Status-Codando%20%F0%9F%9A%80-2ea043?style=for-the-badge&labelColor=0d1117" alt="Status" />
+  <img src="https://img.shields.io/badge/Curso-T%C3%A9c.%20Inform%C3%A1tica-1f2937?style=for-the-badge&logo=visual-studio-code&logoColor=2ea043" alt="Curso" />
+  <a href="https://antonio-carlos14.github.io/Portif-lio2.0/">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio%20Web-Acessar-0d1117?style=for-the-badge&logo=githubpages&logoColor=white&color=238636" alt="Portfólio Web" />
+  </a>
+  <br><br>
+  <img src="https://komarev.com/ghpvc/?username=antonio-carlos14&label=Visitas%20no%20Perfil&color=2ea043&style=flat-square" alt="Contador de Visitas" />
+</div>
+
+<br>
+
 <!-- Seção About Me com Avatar alinhado ao topo -->
 <table align="center" width="100%">
   <tr>
@@ -77,9 +90,15 @@
 
 <br>
 
-<!-- Gráfico de Contribuições -->
+<!-- Gráficos de Commits e Atividade (Acima da Cobrinha) -->
 <div align="center">
-  <img src="https://workers.dev" alt="Gráfico de Atividade" />
+  <h3>📊 Raio-X de Commits e Atividade</h3>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=antonio-carlos14&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de Commits e Atividade" />
+  <br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=antonio-carlos14&theme=tokyonight&utcOffset=-3" alt="Horário Mais Produtivo de Commits" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=antonio-carlos14&theme=tokyonight" alt="Repositórios por Linguagem" />
+  <br>
+  <img src="https://github-profile-trophy.vercel.app/?username=antonio-carlos14&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="Conquistas no GitHub" />
 </div>
 
 <br>
