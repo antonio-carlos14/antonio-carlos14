@@ -27,7 +27,6 @@
       <h2>Sobre Mim ☕ <img width="30" height="42" align="absmiddle" alt="Sticker Café" src="https://github.com/user-attachments/assets/07688263-d942-47a7-ac50-71550708238f" /></h2>
       <p>
         Bem-vindo ao meu GitHub! 👋 <br>
-        <strong>(Acesse meu <a href="https://antonio-carlos14.github.io/Portif-lio2.0/">Portfólio Profissional (Tematizado)</a> para uma visão resumida e profissional do Técnico.)</strong>
       </p>
       <p>
         Me chamo <strong>Antônio</strong> e estou cursando <strong>Informática</strong> na <em>EEEP. Deputado Roberto Mesquita</em>. <br>
