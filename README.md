@@ -26,28 +26,18 @@
     <td width="70%" align="center" valign="top">
       <h2>Sobre Mim ☕ <img width="30" height="42" align="absmiddle" alt="Sticker Café" src="https://github.com/user-attachments/assets/07688263-d942-47a7-ac50-71550708238f" /></h2>
       <p>
-        Bem-vindo ao meu GitHub! 👋 <br>
+        Bem-vindo ao meu GitHub! 👋 <img height="28" align="absmiddle" alt="Matheuzinho" src="https://github.com/user-attachments/assets/a7515e4a-36ce-410d-b63d-0ef615b31d91" /> <br>
       </p>
       <p>
         Me chamo <strong>Antônio</strong> e estou cursando <strong>Informática</strong> na <em>EEEP. Deputado Roberto Mesquita</em>. <br>
-        Da queda, ao <strong>Topo!</strong> <br>
+        Da queda, ao <strong>Topo!</strong> <img height="28" align="absmiddle" alt="Breno Bidon" src="https://github.com/user-attachments/assets/f86b00a1-40da-4bd5-b4cf-20d00c732594" /> <br>
         Totalmente im-<strong>PAR-CI-AAL</strong>
       </p>
       <blockquote>
         <p>
-          <em>"Na física, a força resultante determina a aceleração, mas na vida, resultados extraordinários não surgem de forças isoladas, mas de forças direcionadas e impulsionadas na direção certa."</em> ⛈️ 🧠
+          <em>"Na física, a força resultante determina a aceleração, mas na vida, resultados extraordinários não surgem de forças isoladas, mas de forças direcionadas e impulsionadas na direção certa."<img height="28" align="absmiddle" alt="Garro" src="https://github.com/user-attachments/assets/f9818c1c-2993-4d61-b0f8-15ce5534368b" /></em> ⛈️ 🧠
         </p>
-        <h3><strong>Eu...</strong></h3>
-        <p>
-          <em>"Posso ser quem vai te deixar na cara do Gol, como <strong>Rodrigo Garro</strong>."</em> <img height="28" align="absmiddle" alt="Garro" src="https://github.com/user-attachments/assets/f9818c1c-2993-4d61-b0f8-15ce5534368b" /><br>
-          <em>"Posso fazer o Facão para você jogar livremente, como <strong>Yuri Alberto</strong>."</em> <img height="28" align="absmiddle" alt="Yuri Alberto" src="https://github.com/user-attachments/assets/d9c774ca-4346-47fc-8758-930241774b0b" /><br>
-          <em>"Farei tudo que puder por você mesmo que por um breve momento, como <strong>Roger Guedes</strong>."</em><br>
-          <em>"Jogo na função que você mais estiver carecido, como <strong>Matheuzinho</strong>."</em> <img height="28" align="absmiddle" alt="Matheuzinho" src="https://github.com/user-attachments/assets/a7515e4a-36ce-410d-b63d-0ef615b31d91" /><br>
-          <em>"Posso ser quem irá cobrar o Pênalti decisivo, como <strong>Breno Bidon</strong> na Copa do Brasil."</em> <img height="28" align="absmiddle" alt="Breno Bidon" src="https://github.com/user-attachments/assets/f86b00a1-40da-4bd5-b4cf-20d00c732594" /><br>
-          <em>"Aceitaria trabalhar por amor sem exigir dinheiro dependendo da sua situação, como <strong>Ángel Romero</strong> pelo Corinthians."</em><br>
-          <em>"Faria o possível para evoluirmos juntos enquanto conjunto, como <strong>Talles Mágico</strong>."</em><br>
-          <em>"Jamais te trairia, como <strong>Carlos Miguel</strong>."</em>
-        </p>
+        <h3><strong>Eu...<img height="28" align="absmiddle" alt="Yuri Alberto" src="https://github.com/user-attachments/assets/d9c774ca-4346-47fc-8758-930241774b0b" /></strong></h3>
       </blockquote>
     </td>
   </tr>
