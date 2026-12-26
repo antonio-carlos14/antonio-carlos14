@@ -37,7 +37,7 @@
         <p>
           <em>"Na física, a força resultante determina a aceleração, mas na vida, resultados extraordinários não surgem de forças isoladas, mas de forças direcionadas e impulsionadas na direção certa."<img height="28" align="absmiddle" alt="Garro" src="https://github.com/user-attachments/assets/f9818c1c-2993-4d61-b0f8-15ce5534368b" /></em> ⛈️ 🧠
         </p>
-        <h3><strong>Eu...<img height="28" align="absmiddle" alt="Yuri Alberto" src="https://github.com/user-attachments/assets/d9c774ca-4346-47fc-8758-930241774b0b" /></strong></h3>
+        <p><strong>Eu...<img height="28" align="absmiddle" alt="Yuri Alberto" src="https://github.com/user-attachments/assets/d9c774ca-4346-47fc-8758-930241774b0b" /></strong></p>
       </blockquote>
     </td>
   </tr>
@@ -59,8 +59,7 @@
 
 <!-- Citação Dev com Fundo Escuro -->
 <div align="center">
-  <h3>✍️ Frase Aleatória de Dev 🎮🕹️👾 <img width="32" height="32" alt="b65f91b58edd46faabdc685aeefcf37d~tplv-dhq7zx4c1p-video2sticker-mid" src="https://github.com/user-attachments/assets/cd140e07-caf8-4462-ba79-3f4bd8a3656b" />
-</h3>
+  <h3>✍️ Frase Aleatória de Dev 🎮🕹️👾 <img width="32" height="32" alt="b65f91b58edd46faabdc685aeefcf37d~tplv-dhq7zx4c1p-video2sticker-mid" src="https://github.com/user-attachments/assets/cd140e07-caf8-4462-ba79-3f4bd8a3656b" /></h3>
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="Random Dev Quote" />
 </div>
 
@@ -68,13 +67,13 @@
 
 <!-- Estatísticas Dinâmicas, Sequências e Gráfico de Linguagens Centralizado -->
 <div align="center">
-  <a href="https://github.com/antonio-carlos14">
-  </a>
   <img src="https://streak-stats.demolab.com/?user=antonio-carlos14&theme=tokyonight&hide_border=true&locale=pt" alt="Sequência de Contribuições" />
   <br>
   <a href="https://github.com/antonio-carlos14">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=antonio-carlos14&layout=compact&theme=tokyonight&hide_border=true&locale=pt-BR" alt="Linguagens mais usadas" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=antonio-carlos14&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&locale=pt-BR" alt="Linguagens mais usadas" />
   </a>
+  <!-- TOP_LANGS:START -->
+  <!-- TOP_LANGS:END -->
 </div>
 
 <br>
@@ -94,7 +93,7 @@
 <!-- Rodapé / Status -->
 <div align="center">
   <h4>
-    Processando... 
+    Processando...
     <img width="40" height="40" align="absmiddle" alt="Yami" src="https://media1.tenor.com/m/CIP5szhfb40AAAAC/black-clover-yami-fight.gif" />
     <img width="40" height="40" align="absmiddle" alt="Gif Extra" src="https://i.pinimg.com/originals/bd/b1/f2/bdb1f2848d8546d50e82c4ffd43b786f.gif" />
   </h4>
